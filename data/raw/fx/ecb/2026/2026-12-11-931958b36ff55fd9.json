@@ -1,0 +1,32 @@
+{
+  "provider": "European Central Bank",
+  "dataset": "EXR",
+  "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+KRW+JPY+CNY.EUR.SP00.A?format=csvdata",
+  "observation_date": "2026-12-11",
+  "quote_convention": "currency units per 1 EUR",
+  "retrieved_at_utc": "2026-12-12T08:50:36.900892+00:00",
+  "content_sha256": "931958b36ff55fd9e4cc9a4ea11ffd2bf06f9735bfe8110b420648231d0a9993",
+  "observations": [
+    {
+      "date": "2026-12-11",
+      "currency": "CNY",
+      "units_per_eur": 7.2284
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "JPY",
+      "units_per_eur": 174.42
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "KRW",
+      "units_per_eur": 1434.19
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "USD",
+      "units_per_eur": 1.082
+    }
+  ],
+  "note": "ECB reference rates are not intraday spot quotes or V values; publication and market calendars differ."
+}
